@@ -1,0 +1,27 @@
+FRACTIONS
+
+WHAT IS A FRACTION?
+A fraction is a way to show equal parts of a whole thing (like a pizza, a chocolate bar, or a bag of marbles). Every fraction has two numbers separated by a line:
++
+   Top number (Numerator)    -> How many parts you HAVE or took.
+  ---------------------------------------------------------------
+   Bottom number (Denominator) -> How many EQUAL parts the whole is cut into.
+
+For example, in 3/8:
+- The bottom number (8) means the whole is cut into 8 equal pieces.
+- The top number (3) means you have 3 of those pieces.
+
+AN EVERYDAY EXAMPLE
+Imagine you have a chocolate bar broken into 4 equal squares:
+[  1  |  2  |  3  |  4  ]
+
+1. Naming a piece: If you eat 1 square, you ate 1/4 (one-quarter) of the bar.
+2. Same amount, different name (Equivalent fractions): If you eat 2 squares (2/4), you have eaten half the bar! So 2/4 is the exact same amount as 1/2.
+3. Sharing a group of things: Suppose you have 12 grapes and want to give 1/4 to a friend. Split the 12 grapes into 4 equal piles (3 grapes in each pile). One pile is 1/4, so you give 3 grapes.
+4. Adding pieces together: If you eat 1/2 of a sandwich (which is the same as 2/4) and then eat 1/4 more, you have eaten 2/4 + 1/4 = 3/4 of the sandwich.
+5. Comparing sizes: If you cut one cake into 3 big slices and an identical cake into 5 smaller slices, 2 slices out of 3 (2/3) gives you more cake than 3 slices out of 5 (3/5). You can check by finding a matching bottom number (15): 2/3 = 10/15, while 3/5 = 9/15.
+
+REMEMBER
+- All parts of a fraction MUST be the exact same size.
+- A bigger bottom number means the whole is cut into MORE pieces, so each piece is SMALLER (1/4 is smaller than 1/2).
+- To add or compare fractions easily, make their bottom numbers match first!
